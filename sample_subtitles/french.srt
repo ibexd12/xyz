@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:05,000
+Bienvenue sur SwiftShare
+
+2
+00:00:05,000 --> 00:00:10,000
+Regardez des vidéos ensemble en temps réel
+
+3
+00:00:10,000 --> 00:00:15,000
+Sélectionnez votre langue de sous-titres préférée
+
+4
+00:00:15,000 --> 00:00:20,000
+Choisissez votre piste audio
+
+5
+00:00:20,000 --> 00:00:25,000
+Profitez d'un visionnage synchronisé avec vos amis
